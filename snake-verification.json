@@ -1,0 +1,17 @@
+{
+  "verified_at": "2026-12-05T07:45:47.434485+00:00",
+  "total_contributions": 1618,
+  "workflow_token_contributions": 1618,
+  "additional_contributions_with_owner_token": 0,
+  "restricted_contributions": 0,
+  "workflow_token_restricted_contributions": 1550,
+  "active_days": 124,
+  "verified_cells_per_svg": 371,
+  "from": "2025-11-30",
+  "to": "2026-12-05",
+  "calendar_sha256": "bcbac0c4ddb60122c3d12de749c4a32a9a94f26c4b3e1ada538f586f65a200d3",
+  "svg_sha256": {
+    "github-contribution-grid-snake.svg": "328b1dd944ed02f83cd057fe98f1325b0ec7638e4b3f3e392d159de6e3e0aa80",
+    "github-contribution-grid-snake-dark.svg": "7ffb05156bebcff75dcbfa303a5932cec74621f00369a40fd58c8026f5dc957c"
+  }
+}
