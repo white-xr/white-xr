@@ -1,0 +1,17 @@
+{
+  "verified_at": "2026-12-26T13:07:30.287910+00:00",
+  "total_contributions": 2807,
+  "workflow_token_contributions": 2807,
+  "additional_contributions_with_owner_token": 0,
+  "restricted_contributions": 0,
+  "workflow_token_restricted_contributions": 2738,
+  "active_days": 141,
+  "verified_cells_per_svg": 371,
+  "from": "2025-12-21",
+  "to": "2026-12-26",
+  "calendar_sha256": "5a5abed8416de55aae4d38deec0a25366811d11bd5bab96c91cbf320a92652dc",
+  "svg_sha256": {
+    "contribution-terrain-light.svg": "a6ce5789680b756da4b637281bca067c1a04a9fb072f7af1d289875a8508efb1",
+    "contribution-terrain-dark.svg": "2a37e2afca382fe236a103f36a2ea498dd03bee331057c88c4072d58159b4d7b"
+  }
+}
